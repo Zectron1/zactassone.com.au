@@ -8,3 +8,5 @@ deployment:
     - /bin/rm -rf $DEPLOYPATH/about $DEPLOYPATH/speaking $DEPLOYPATH/contact
     - /bin/mkdir -p $DEPLOYPATH/tips
     - /bin/cp -Rf tips/. $DEPLOYPATH/tips/
+    - /bin/mkdir -p $DEPLOYPATH/book
+    - /bin/cp -Rf book/. $DEPLOYPATH/book/
